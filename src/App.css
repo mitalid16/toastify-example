@@ -1,38 +1,36 @@
-.App {
+form{
+  flex-direction: column;
+  justify-content: center;
+  width: 35px;
+  margin: auto;
+  background-color: white;
+  margin-top: 33px;
+  padding: 11px;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.heading{
+  text-align: center;
+  font-weight: 600;
+  font-size: 33px;
+  margin-top: 0px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+form:input{
+  width: 90%;
+  border: 1px solid black;
+  padding: 6px;
+  font-size: 18px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.fieldName{
+  text-align: left;
+  margin-left: 11px;
+  font-weight: 500;
 }
+form .data{
 
-.App-link {
-  color: #61dafb;
+  font-size: 15px;
+  text-align: left;
+ 
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+form .noData{
+  color: red;
 }
